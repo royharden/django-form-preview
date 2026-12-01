@@ -1,0 +1,9 @@
+[project]
+name = "django-form-preview"
+version = "0.1.0"
+description = "Offline one-row Django form preview for a synthetic product."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
